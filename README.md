@@ -6,8 +6,10 @@ Paso 1: Tener instalados los programas necesarios: un IDE de tu preferencia(VSCo
 Paso 2: Clonar repositorio.
 
 Paso 3: Instalar Node.js y npm. Luego, instala las dependencias (Express) dentro del proyecto.
+1) npm init -y
+2) npm install express
 
-Paso 4: Abrir una terminal dónde esté el proyecto para poder correr levantar el proyecto con el comando "node server.js".
+Paso 4: Una vez hayamos instalado las dependencias necesarias, debemos levantar el proyecto con el comando "node server.js", siempre en la misma terminal.
 
 Una vez el proyecto esté levantado, abrimos Postman para realizar pruebas de los endpoints.
 
@@ -39,7 +41,8 @@ Y por último, para el endpoint que calcula todo el balance, escribimos:
 
 Siguiendo estos pasos podremos levantar el proyecto correctamente y realizar todas las pruebas que querramos en los endpoints. Si el proyecto no está inicializado, no podremos probar los endpoints en Postman o Insomnia.
 
-Autor:
+Autor[
 Nombre: Pablo Esteban Castellón Cerritos.
 Carnet: 00190622.
 Sección: 01.
+]

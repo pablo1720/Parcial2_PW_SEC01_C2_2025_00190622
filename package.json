@@ -1,10 +1,11 @@
 {
   "name": "parcial2_pw_sec01_c2_2025_00190622",
   "version": "1.0.0",
-  "description": "",
+  "description": "Este repósitorio contiene nuestro Parcial 2 construído con Node.js y Express. Usamos endpoints para listar, buscar y calcular. Hacemos uso de una aplicación cómo Insomnia o Postman para realizar las pruebas de los endpoints. A continuación están los pasos a seguir para poder inicializar el proyecto de manera correcta:",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
   "repository": {
     "type": "git",
