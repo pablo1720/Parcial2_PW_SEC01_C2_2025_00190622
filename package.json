@@ -1,0 +1,24 @@
+{
+  "name": "parcial2_pw_sec01_c2_2025_00190622",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pablo1720/Parcial2_PW_SEC01_C2_2025_00190622.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/pablo1720/Parcial2_PW_SEC01_C2_2025_00190622/issues"
+  },
+  "homepage": "https://github.com/pablo1720/Parcial2_PW_SEC01_C2_2025_00190622#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
